@@ -4,7 +4,7 @@
   "type": "module",
   "dependencies": {
     "dayjs": "^1.11.21",
-    "jquery": "^4.0.0",
+    "jquery": "^4.1.0",
     "leaflet": "^1.9.4",
     "leaflet.awesome-markers": "^2.0.5",
     "leaflet.locatecontrol": "^0.84.2",
